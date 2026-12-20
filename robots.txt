@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rla161210-dotcom.github.io/yeosususanmarket/sitemap.xml
+Sitemap: https://yeosususanmarket.kr/sitemap.xml
