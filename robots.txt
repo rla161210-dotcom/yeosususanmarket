@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rla161210-dotcom.github.io/yeosu-susan-market/sitemap.xml
